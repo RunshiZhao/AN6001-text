@@ -1,7 +1,7 @@
 import joblib
 import gradio as gr
-model = joblib.load(r"/content/model.pkl")
-cv = joblib.load(r"/content/cv.pkl")
+model = joblib.load(r"model.pkl")
+cv = joblib.load(r"cv.pkl")
 def predict(q):
   q = cv.transform([q])
   pred = model.predict(q)[0]
